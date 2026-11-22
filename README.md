@@ -30,7 +30,7 @@ Descargador de audio de YouTube con interfaz gráfica. Convierte cualquier video
 ### 1. Clona el repositorio
 
 ```bash
-git clone https://github.com/TU_USUARIO/yt-mp3-downloader.git
+git clone https://github.com/YaleDiaz/yt-mp3-downloader.git
 cd yt-mp3-downloader
 ```
 
